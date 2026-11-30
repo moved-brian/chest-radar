@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T20:29:05Z",
- "total": 100,
+ "generated_at": "2026-11-30T08:13:44Z",
+ "total": 135,
  "sources": {
-  "TSPCCM": 212,
+  "TSPCCM": 247,
   "肺癌學會": 15,
   "結核學會": 6,
   "急救加護": 43,
@@ -29,7 +29,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10419",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -49,7 +49,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10363",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -69,7 +69,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10421",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -89,7 +89,7 @@
    "credit": "睡眠 1 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=2",
-   "scraped_at": "2026-11-29T20:28:53Z",
+   "scraped_at": "2026-11-30T08:13:31Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -109,7 +109,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10412",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -129,7 +129,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10356",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -149,7 +149,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10444",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -169,7 +169,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10428",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -189,7 +189,7 @@
    "credit": "睡眠 1 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=2",
-   "scraped_at": "2026-11-29T20:28:53Z",
+   "scraped_at": "2026-11-30T08:13:31Z",
    "first_seen": "2026-11-08"
   },
   {
@@ -209,7 +209,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10401",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -229,7 +229,7 @@
    "credit": "睡眠 2 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=2",
-   "scraped_at": "2026-11-29T20:28:53Z",
+   "scraped_at": "2026-11-30T08:13:31Z",
    "first_seen": "2026-11-08"
   },
   {
@@ -249,7 +249,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10466",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-27"
   },
   {
@@ -269,7 +269,7 @@
    "credit": "睡眠 1 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=2",
-   "scraped_at": "2026-11-29T20:28:53Z",
+   "scraped_at": "2026-11-30T08:13:31Z",
    "first_seen": "2026-11-08"
   },
   {
@@ -289,7 +289,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10382",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -309,7 +309,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10349",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -329,7 +329,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10374",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -349,7 +349,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10457",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -369,7 +369,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10413",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -389,7 +389,7 @@
    "credit": "胸重 B類 16 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10372",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -409,7 +409,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10427",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -429,7 +429,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10170",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -449,7 +449,7 @@
    "credit": "睡眠 1 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=2",
-   "scraped_at": "2026-11-29T20:28:53Z",
+   "scraped_at": "2026-11-30T08:13:31Z",
    "first_seen": "2026-11-08"
   },
   {
@@ -469,7 +469,7 @@
    "credit": "肺癌 14 分",
    "note": "",
    "url": "https://www.tlcs.org.tw/ehc-tlcs/s/w/edu/scheduleInfo1/schedule/1487",
-   "scraped_at": "2026-11-29T20:28:24Z",
+   "scraped_at": "2026-11-30T08:13:14Z",
    "first_seen": "2026-11-26"
   },
   {
@@ -489,7 +489,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10464",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-26"
   },
   {
@@ -509,7 +509,7 @@
    "credit": "胸重 B類 8 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10463",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -529,7 +529,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10465",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-27"
   },
   {
@@ -549,7 +549,7 @@
    "credit": "肺癌 1 分",
    "note": "",
    "url": "https://www.tlcs.org.tw/ehc-tlcs/s/w/edu/scheduleInfo1/schedule/1481",
-   "scraped_at": "2026-11-29T20:28:24Z",
+   "scraped_at": "2026-11-30T08:13:14Z",
    "first_seen": "2026-11-13"
   },
   {
@@ -569,7 +569,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10425",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -589,7 +589,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10414",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -609,7 +609,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10429",
-   "scraped_at": "2026-11-29T20:28:20Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -629,7 +629,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 11/30 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122479-thoracic-oncology-year-in-review-2026-30-november-2026",
-   "scraped_at": "2026-11-29T20:28:55Z",
+   "scraped_at": "2026-11-30T08:13:34Z",
    "first_seen": "2026-11-06"
   },
   {
@@ -649,7 +649,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10406",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -669,7 +669,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 12/1 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-121692-the-exposome-approach-in-respiratory-diseases-where-do-we-stand-and-whats-next-1-december-2026",
-   "scraped_at": "2026-11-29T20:28:56Z",
+   "scraped_at": "2026-11-30T08:13:36Z",
    "first_seen": "2026-11-06"
   },
   {
@@ -689,7 +689,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10375",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -709,7 +709,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10445",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -729,7 +729,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10468",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-27"
   },
   {
@@ -749,7 +749,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10389",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -769,7 +769,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10436",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -789,7 +789,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10469",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-27"
   },
   {
@@ -809,7 +809,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 12/3 18:00-19:00 CET",
    "url": "https://channel.ersnet.org/media-122477-unravelling-the-hf-copd-diagnostic-puzzle-a-joint-esc-ers-webinar-3-december-2026",
-   "scraped_at": "2026-11-29T20:28:58Z",
+   "scraped_at": "2026-11-30T08:13:37Z",
    "first_seen": "2026-11-06"
   },
   {
@@ -829,8 +829,28 @@
    "credit": "睡眠 1 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=2",
-   "scraped_at": "2026-11-29T20:28:53Z",
+   "scraped_at": "2026-11-30T08:13:31Z",
    "first_seen": "2026-11-08"
+  },
+  {
+   "id": "tspccm-10490",
+   "title": "影像診療研討會",
+   "date": "2026-12-04",
+   "end_date": "",
+   "time": "08:00 ~ 09:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "胸腔內科",
+   "location": "花蓮慈濟醫院大愛七樓702教室",
+   "region": "東區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10490",
+   "scraped_at": "2026-11-30T08:13:11Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tssm-11235",
@@ -849,7 +869,7 @@
    "credit": "睡眠 3 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=2",
-   "scraped_at": "2026-11-29T20:28:53Z",
+   "scraped_at": "2026-11-30T08:13:31Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -869,7 +889,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10378",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -889,7 +909,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10171",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -909,7 +929,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10467",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-27"
   },
   {
@@ -929,7 +949,7 @@
    "credit": "睡眠 8 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=1",
-   "scraped_at": "2026-11-29T20:28:49Z",
+   "scraped_at": "2026-11-30T08:13:28Z",
    "first_seen": "2026-11-08"
   },
   {
@@ -949,7 +969,7 @@
    "credit": "胸重 B類 6 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10452",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -969,7 +989,7 @@
    "credit": "胸重 B類 12 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10443",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -989,7 +1009,7 @@
    "credit": "睡眠 5 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=2",
-   "scraped_at": "2026-11-29T20:28:53Z",
+   "scraped_at": "2026-11-30T08:13:31Z",
    "first_seen": "2026-11-14"
   },
   {
@@ -1009,8 +1029,48 @@
    "credit": "胸重 申請中",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10273",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-10-24"
+  },
+  {
+   "id": "tspccm-10502",
+   "title": "2026 GOLD International Conference × Taiwan COPD Biologics Forum",
+   "date": "2026-12-05",
+   "end_date": "",
+   "time": "17:30 ~ 20:30",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "學術研討會",
+   "level": "society",
+   "organizer": "GSK",
+   "location": "台北國泰萬怡; 2F 蘭花廳",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 3 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10502",
+   "scraped_at": "2026-11-30T08:13:11Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10479",
+   "title": "115年12月06日(日) 全民健康保險慢性阻塞性肺病醫療給付改善方案之教育訓練課程 『健保慢性阻塞性肺病照護醫師資格認證進修課",
+   "date": "2026-12-06",
+   "end_date": "",
+   "time": "08:50 ~ 16:35",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "認證考試",
+   "level": "society",
+   "organizer": "台灣慢性阻塞性肺病學會",
+   "location": "臺北榮民總醫院 致德樓 第四會議室",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 8 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10479",
+   "scraped_at": "2026-11-30T08:13:11Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tssm-11256",
@@ -1029,7 +1089,7 @@
    "credit": "睡眠 8 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=1",
-   "scraped_at": "2026-11-29T20:28:49Z",
+   "scraped_at": "2026-11-30T08:13:28Z",
    "first_seen": "2026-11-08"
   },
   {
@@ -1049,8 +1109,28 @@
    "credit": "胸重 B類 5 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10453",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-17"
+  },
+  {
+   "id": "tspccm-10486",
+   "title": "基層呼吸道研討會",
+   "date": "2026-12-06",
+   "end_date": "",
+   "time": "10:00 ~ 13:30",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "學術研討會",
+   "level": "society",
+   "organizer": "台灣分級醫療學會",
+   "location": "台北市中正區衡陽路18號(上海極品海鮮餐廳)",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 3 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10486",
+   "scraped_at": "2026-11-30T08:13:11Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tsccm-0524f22d23",
@@ -1069,8 +1149,28 @@
    "credit": "重症",
    "note": "",
    "url": "https://www.tsccm.org.tw/od/Academic/index.asp?act_kindid=1",
-   "scraped_at": "2026-11-29T20:28:42Z",
+   "scraped_at": "2026-11-30T08:13:22Z",
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "tspccm-10480",
+   "title": "胸腔暨重症期刊討論會",
+   "date": "2026-12-07",
+   "end_date": "",
+   "time": "14:00 ~ 15:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "成大醫院胸腔內科",
+   "location": "成大醫院住院大樓2樓胸腔科辦公室",
+   "region": "南區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10480",
+   "scraped_at": "2026-11-30T08:13:11Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tspccm-10432",
@@ -1089,7 +1189,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10432",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1109,7 +1209,7 @@
    "credit": "胸重 B類 8 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10455",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -1129,7 +1229,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10407",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -1149,7 +1249,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 12/8 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122359-interstitial-lung-disease-clinical-year-in-review-2026-8-december-2026",
-   "scraped_at": "2026-11-29T20:28:59Z",
+   "scraped_at": "2026-11-30T08:13:38Z",
    "first_seen": "2026-11-06"
   },
   {
@@ -1169,7 +1269,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10395",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -1189,8 +1289,28 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10446",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:11Z",
    "first_seen": "2026-11-04"
+  },
+  {
+   "id": "tspccm-10495",
+   "title": "肺結核討論會",
+   "date": "2026-12-09",
+   "end_date": "",
+   "time": "16:00 ~ 17:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "萬芳醫院胸腔內科",
+   "location": "萬芳醫院五樓506會議室",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10495",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tspccm-10441",
@@ -1209,7 +1329,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10441",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1229,7 +1349,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10437",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1249,8 +1369,48 @@
    "credit": "睡眠 1 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=1",
-   "scraped_at": "2026-11-29T20:28:49Z",
+   "scraped_at": "2026-11-30T08:13:28Z",
    "first_seen": "2026-10-24"
+  },
+  {
+   "id": "tspccm-10491",
+   "title": "影像診療研討會",
+   "date": "2026-12-11",
+   "end_date": "",
+   "time": "08:00 ~ 09:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "胸腔內科",
+   "location": "花蓮慈濟醫院大愛七樓702教室",
+   "region": "東區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10491",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10475",
+   "title": "1151211期刊雜誌研討會",
+   "date": "2026-12-11",
+   "end_date": "",
+   "time": "08:30 ~ 09:30",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "奇美醫院加護醫學部",
+   "location": "奇美醫院第二大樓4F ICU討論室",
+   "region": "南區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10475",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tspccm-10454",
@@ -1269,7 +1429,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10454",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -1289,7 +1449,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10462",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -1309,7 +1469,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 12/11 15:00-16:00 CET",
    "url": "https://channel.ersnet.org/media-122360-sleep-disordered-breathing-year-in-review-2026-11-december-2026",
-   "scraped_at": "2026-11-29T20:29:00Z",
+   "scraped_at": "2026-11-30T08:13:39Z",
    "first_seen": "2026-11-06"
   },
   {
@@ -1329,7 +1489,7 @@
    "credit": "睡眠 4 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=1",
-   "scraped_at": "2026-11-29T20:28:49Z",
+   "scraped_at": "2026-11-30T08:13:28Z",
    "first_seen": "2026-11-08"
   },
   {
@@ -1349,7 +1509,7 @@
    "credit": "",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10331",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -1369,7 +1529,7 @@
    "credit": "重症",
    "note": "",
    "url": "https://www.tsccm.org.tw/od/Academic/index.asp?act_kindid=1",
-   "scraped_at": "2026-11-29T20:28:42Z",
+   "scraped_at": "2026-11-30T08:13:22Z",
    "first_seen": "2026-11-11"
   },
   {
@@ -1389,7 +1549,7 @@
    "credit": "重症 6",
    "note": "",
    "url": "https://www.tsccm.org.tw/Academic/index_other.asp",
-   "scraped_at": "2026-11-29T20:28:40Z",
+   "scraped_at": "2026-11-30T08:13:22Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -1409,7 +1569,7 @@
    "credit": "胸重 重症聯甄 4 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10385",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-10-30"
   },
   {
@@ -1429,7 +1589,7 @@
    "credit": "胸重 B類 9 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10442",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1449,8 +1609,68 @@
    "credit": "睡眠 2 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=1",
-   "scraped_at": "2026-11-29T20:28:49Z",
+   "scraped_at": "2026-11-30T08:13:28Z",
    "first_seen": "2026-11-08"
+  },
+  {
+   "id": "tspccm-10494",
+   "title": "第二屆（Impulse Oscillometry,IOS）醫師暨技術人員IOS操作及判讀認證課程",
+   "date": "2026-12-13",
+   "end_date": "",
+   "time": "13:00 ~ 17:30",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "認證考試",
+   "level": "society",
+   "organizer": "臺灣兒科醫學會/台灣兒童胸腔暨重症醫學會/高雄醫學大學附設醫院小兒部",
+   "location": "高雄醫學大學第一教學大樓1樓110與111共同教室",
+   "region": "南區",
+   "online": false,
+   "credit": "胸重 B類 4 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10494",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10476",
+   "title": "1151214期刊雜誌研討會",
+   "date": "2026-12-14",
+   "end_date": "",
+   "time": "08:30 ~ 09:30",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "奇美醫院加護醫學部",
+   "location": "奇美醫院第二大樓4F ICU討論室",
+   "region": "南區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10476",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10481",
+   "title": "胸腔暨重症期刊討論會",
+   "date": "2026-12-14",
+   "end_date": "",
+   "time": "14:00 ~ 15:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "成大醫院胸腔內科",
+   "location": "成大醫院住院大樓2樓胸腔科辦公室",
+   "region": "南區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10481",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tspccm-10433",
@@ -1469,7 +1689,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10433",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1489,8 +1709,48 @@
    "credit": "睡眠 2 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=1",
-   "scraped_at": "2026-11-29T20:28:49Z",
+   "scraped_at": "2026-11-30T08:13:28Z",
    "first_seen": "2026-10-24"
+  },
+  {
+   "id": "tspccm-10473",
+   "title": "內科加護病房病例討論會暨醫中教授教學指導",
+   "date": "2026-12-15",
+   "end_date": "",
+   "time": "09:00 ~ 10:30",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "衛生福利部臺北醫院胸腔病科",
+   "location": "衛生福利部臺北醫院8樓第一會議室",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10473",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10482",
+   "title": "間質性肺病多團隊病例討論會",
+   "date": "2026-12-15",
+   "end_date": "",
+   "time": "13:00 ~ 14:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "成大醫院胸腔內科",
+   "location": "成大醫院住院大樓2樓胸腔科辦公室",
+   "region": "南區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10482",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tspccm-10408",
@@ -1509,7 +1769,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10408",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -1529,7 +1789,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 12/15 18:00-19:30 CET",
    "url": "https://channel.ersnet.org/media-122482-ai-enabled-sleep-medicine-clinical-application-in-paediatric-and-adult-osa-15-december-2026",
-   "scraped_at": "2026-11-29T20:29:01Z",
+   "scraped_at": "2026-11-30T08:13:40Z",
    "first_seen": "2026-11-06"
   },
   {
@@ -1549,7 +1809,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10411",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -1569,8 +1829,88 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10447",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
+  },
+  {
+   "id": "tspccm-10483",
+   "title": "胸腔內科病例討論會",
+   "date": "2026-12-16",
+   "end_date": "",
+   "time": "12:00 ~ 13:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "成大醫院胸腔內科",
+   "location": "成大醫院住院大樓2樓胸腔科辦公室",
+   "region": "南區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10483",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10496",
+   "title": "肺結核討論會",
+   "date": "2026-12-16",
+   "end_date": "",
+   "time": "16:00 ~ 17:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "萬芳醫院胸腔內科",
+   "location": "萬芳醫院五樓506會議室",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10496",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10503",
+   "title": "2026 肺癌精準治療新進展：非小細胞肺癌第一線治療策略與健保給付臨床應用",
+   "date": "2026-12-16",
+   "end_date": "",
+   "time": "19:00 ~ 20:30",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "學術研討會",
+   "level": "society",
+   "organizer": "台灣肺癌研究學會",
+   "location": "線上會議",
+   "region": "線上",
+   "online": true,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10503",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10470",
+   "title": "115年度桃園區臨床病例暨胸部X光教學",
+   "date": "2026-12-17",
+   "end_date": "",
+   "time": "14:00 ~ 17:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "學術研討會",
+   "level": "society",
+   "organizer": "桃園醫院胸腔科",
+   "location": "聯新國際醫院",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 3 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10470",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tssm-11273",
@@ -1589,7 +1929,7 @@
    "credit": "睡眠 1 分",
    "note": "",
    "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-11-23&edate=2027-03-30&page=1",
-   "scraped_at": "2026-11-29T20:28:49Z",
+   "scraped_at": "2026-11-30T08:13:28Z",
    "first_seen": "2026-11-14"
   },
   {
@@ -1609,8 +1949,28 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10438",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
+  },
+  {
+   "id": "tspccm-10484",
+   "title": "11512雲嘉地區胸腔月會",
+   "date": "2026-12-17",
+   "end_date": "",
+   "time": "18:30 ~ 20:30",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "學術研討會",
+   "level": "society",
+   "organizer": "嘉義長庚醫院胸腔內科系",
+   "location": "川野風華日式料理(嘉義市西區四維路232號)",
+   "region": "南區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10484",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "ers-122725",
@@ -1629,8 +1989,68 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 12/17 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122725-journal-club-acute-respiratory-distress-syndrome-60-year-anniversary-are-we-there-yet-17-december-2026",
-   "scraped_at": "2026-11-29T20:29:02Z",
+   "scraped_at": "2026-11-30T08:13:41Z",
    "first_seen": "2026-11-14"
+  },
+  {
+   "id": "tspccm-10492",
+   "title": "影像診療研討會",
+   "date": "2026-12-18",
+   "end_date": "",
+   "time": "08:00 ~ 09:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "胸腔內科",
+   "location": "花蓮慈濟醫院大愛七樓702教室",
+   "region": "東區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10492",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10501",
+   "title": "115年度結核病防治病例研討會",
+   "date": "2026-12-18",
+   "end_date": "",
+   "time": "12:00 ~ 16:40",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "學術研討會",
+   "level": "society",
+   "organizer": "臺東縣衛生局",
+   "location": "臺東縣衛生局5樓大禮堂",
+   "region": "東區",
+   "online": false,
+   "credit": "胸重 B類 4 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10501",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10488",
+   "title": "1151218結核病個案病例討論會",
+   "date": "2026-12-18",
+   "end_date": "",
+   "time": "14:00 ~ 17:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "衛生福利部桃園醫院-胸腔內科",
+   "location": "桃園醫院醫療大樓13樓會議室",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 3 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10488",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tspccm-10172",
@@ -1649,7 +2069,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10172",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -1669,7 +2089,7 @@
    "credit": "胸重 B類 4 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10430",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1689,8 +2109,28 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10403",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-02"
+  },
+  {
+   "id": "tspccm-10500",
+   "title": "1161219胸腔科雲嘉地方月會",
+   "date": "2026-12-19",
+   "end_date": "",
+   "time": "13:30 ~ 17:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "學術研討會",
+   "level": "society",
+   "organizer": "中國醫藥大學北港附設醫院 胸腔內科",
+   "location": "雲林縣北港鎮新德路123號",
+   "region": "南區",
+   "online": false,
+   "credit": "胸重 B類 3 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10500",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tspccm-10402",
@@ -1709,7 +2149,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10402",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-06"
   },
   {
@@ -1729,7 +2169,7 @@
    "credit": "",
    "note": "",
    "url": "https://www.tstld.org/event_detail/36",
-   "scraped_at": "2026-11-29T20:28:24Z",
+   "scraped_at": "2026-11-30T08:13:15Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -1749,8 +2189,28 @@
    "credit": "重症",
    "note": "",
    "url": "https://www.tsccm.org.tw/od/Academic/index.asp?act_kindid=1",
-   "scraped_at": "2026-11-29T20:28:42Z",
+   "scraped_at": "2026-11-30T08:13:22Z",
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "tspccm-10477",
+   "title": "1151221期刊雜誌研討會",
+   "date": "2026-12-21",
+   "end_date": "",
+   "time": "08:30 ~ 09:30",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "奇美醫院加護醫學部",
+   "location": "奇美醫院第二大樓4F ICU討論室",
+   "region": "南區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10477",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tspccm-10434",
@@ -1769,7 +2229,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10434",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1789,7 +2249,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10409",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -1809,7 +2269,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10440",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1829,8 +2289,48 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10448",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
+  },
+  {
+   "id": "tspccm-10497",
+   "title": "肺結核討論會",
+   "date": "2026-12-23",
+   "end_date": "",
+   "time": "16:00 ~ 17:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "萬芳醫院胸腔內科",
+   "location": "萬芳醫院五樓506會議室",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10497",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10489",
+   "title": "肺癌線上研討會",
+   "date": "2026-12-23",
+   "end_date": "",
+   "time": "19:00 ~ 20:40",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "學術研討會",
+   "level": "society",
+   "organizer": "台灣肺癌學會",
+   "location": "線上會議",
+   "region": "線上",
+   "online": true,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10489",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tspccm-10439",
@@ -1849,8 +2349,28 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10439",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
+  },
+  {
+   "id": "tspccm-10478",
+   "title": "1151228期刊雜誌研討會",
+   "date": "2026-12-28",
+   "end_date": "",
+   "time": "08:30 ~ 09:30",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "奇美醫院加護醫學部",
+   "location": "奇美醫院第二大樓4F ICU討論室",
+   "region": "南區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10478",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "tspccm-10435",
@@ -1869,7 +2389,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10435",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1889,7 +2409,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10451",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -1909,7 +2429,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10426",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1929,7 +2449,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10460",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -1949,8 +2469,168 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10461",
-   "scraped_at": "2026-11-29T20:28:21Z",
+   "scraped_at": "2026-11-30T08:13:12Z",
    "first_seen": "2026-11-17"
+  },
+  {
+   "id": "tspccm-10498",
+   "title": "肺結核討論會",
+   "date": "2026-12-30",
+   "end_date": "",
+   "time": "16:00 ~ 17:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "萬芳醫院胸腔內科",
+   "location": "萬芳醫院五樓506會議室",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10498",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10471",
+   "title": "20270104台北榮民總醫院胸腔腫瘤多專科團隊會議",
+   "date": "2027-01-04",
+   "end_date": "",
+   "time": "15:30 ~ 17:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "台北榮民總醫院胸腔部",
+   "location": "台北榮民總醫院胸腔部會議室",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10471",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10485",
+   "title": "肺結核案例討論會",
+   "date": "2027-01-06",
+   "end_date": "",
+   "time": "07:30 ~ 09:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "陽明大學附設醫院",
+   "location": "陽明大學附設醫院6A會議室",
+   "region": "東區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10485",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10505",
+   "title": "台大醫院胸腔腫瘤多專科診療團隊會議",
+   "date": "2027-01-06",
+   "end_date": "",
+   "time": "07:30 ~ 10:30",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "台大醫院癌症防治中心",
+   "location": "台大醫院研究大樓8F外科部會議室及14C錫琴講堂",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 3 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10505",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10493",
+   "title": "影像診療研討會",
+   "date": "2027-01-08",
+   "end_date": "",
+   "time": "08:00 ~ 09:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "胸腔內科",
+   "location": "花蓮慈濟醫院大愛七樓702教室",
+   "region": "東區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10493",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10472",
+   "title": "20270111台北榮民總醫院胸腔腫瘤多專科團隊會議",
+   "date": "2027-01-11",
+   "end_date": "",
+   "time": "15:30 ~ 17:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "台北榮民總醫院胸腔部",
+   "location": "台北榮民總醫院胸腔部會議室",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10472",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10504",
+   "title": "胸腔科病例併期刊討論會",
+   "date": "2027-01-13",
+   "end_date": "",
+   "time": "07:30 ~ 09:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "陽明大學附設醫院",
+   "location": "陽明大學附設醫院6A會議室",
+   "region": "東區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10504",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "tspccm-10506",
+   "title": "台大醫院胸腔腫瘤多專科診療團隊會議",
+   "date": "2027-01-13",
+   "end_date": "",
+   "time": "07:30 ~ 10:30",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "台大醫院癌症防治中心",
+   "location": "台大醫院研究大樓8F外科部會議室及14C錫琴講堂",
+   "region": "北區",
+   "online": false,
+   "credit": "胸重 B類 3 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10506",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "ers-122798",
@@ -1969,8 +2649,28 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 1/14 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122798-optimising-patients-for-curative-intent-therapy-prehabilitation-risk-reduction-comorbidities-and-shared-decision-making-14-january-2027",
-   "scraped_at": "2026-11-29T20:29:03Z",
+   "scraped_at": "2026-11-30T08:13:42Z",
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "tspccm-10499",
+   "title": "影像診療研討會",
+   "date": "2027-01-15",
+   "end_date": "",
+   "time": "08:00 ~ 09:00",
+   "source": "TSPCCM",
+   "source_name": "胸腔暨重症加護醫學會",
+   "category": "各院討論會",
+   "level": "hospital",
+   "organizer": "胸腔內科",
+   "location": "花蓮慈濟醫院大愛七樓702教室",
+   "region": "東區",
+   "online": false,
+   "credit": "胸重 B類 1 分",
+   "note": "",
+   "url": "https://tspccm.formosasoft.com/conference/10499",
+   "scraped_at": "2026-11-30T08:13:12Z",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "ers-122580",
@@ -1989,7 +2689,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 1/19 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122580-airway-diseases-year-in-review-2026-19-january-2027",
-   "scraped_at": "2026-11-29T20:29:04Z",
+   "scraped_at": "2026-11-30T08:13:43Z",
    "first_seen": "2026-11-06"
   },
   {
@@ -2009,7 +2709,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 2/22 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122261-beyond-silicosis-artificial-stone-dust-as-a-new-global-clinical-emergency-22-february-2027",
-   "scraped_at": "2026-11-29T20:29:05Z",
+   "scraped_at": "2026-11-30T08:13:44Z",
    "first_seen": "2026-11-06"
   }
  ]
