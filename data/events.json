@@ -1,117 +1,17 @@
 {
- "generated_at": "2026-12-13T04:22:02Z",
- "total": 115,
+ "generated_at": "2026-12-14T03:45:49Z",
+ "total": 110,
  "sources": {
   "TSPCCM": 178,
   "肺癌學會": 15,
   "結核學會": 6,
   "急救加護": 45,
   "重症醫學會": 5,
-  "睡眠學會": 24,
+  "睡眠學會": 22,
   "ERS": 9
  },
  "fetch_errors": {},
  "events": [
-  {
-   "id": "tspccm-10443",
-   "title": "Best in 2026 Year Reviews and Debate-華山論劍：龍虎鬥京華篇 Lung Cancer / B",
-   "date": "2026-12-05",
-   "end_date": "2026-12-06",
-   "time": "10:30 ~ 18:00",
-   "source": "TSPCCM",
-   "source_name": "胸腔暨重症加護醫學會",
-   "category": "學術研討會",
-   "level": "society",
-   "organizer": "社團法人台灣臨床腫瘤醫學會",
-   "location": "台北艾麗酒店5F",
-   "region": "北區",
-   "online": false,
-   "credit": "胸重 B類 12 分",
-   "note": "",
-   "url": "https://tspccm.formosasoft.com/conference/10443",
-   "scraped_at": "2026-12-13T04:21:33Z",
-   "first_seen": "2026-11-04"
-  },
-  {
-   "id": "tspccm-10479",
-   "title": "115年12月06日(日) 全民健康保險慢性阻塞性肺病醫療給付改善方案之教育訓練課程 『健保慢性阻塞性肺病照護醫師資格認證進修課",
-   "date": "2026-12-06",
-   "end_date": "",
-   "time": "08:50 ~ 16:35",
-   "source": "TSPCCM",
-   "source_name": "胸腔暨重症加護醫學會",
-   "category": "認證考試",
-   "level": "society",
-   "organizer": "台灣慢性阻塞性肺病學會",
-   "location": "臺北榮民總醫院 致德樓 第四會議室",
-   "region": "北區",
-   "online": false,
-   "credit": "胸重 B類 8 分",
-   "note": "",
-   "url": "https://tspccm.formosasoft.com/conference/10479",
-   "scraped_at": "2026-12-13T04:21:33Z",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "id": "tssm-11256",
-   "title": "第二十二屆睡眠技師訓練課程(二)",
-   "date": "2026-12-06",
-   "end_date": "",
-   "time": "09:00",
-   "source": "睡眠學會",
-   "source_name": "台灣睡眠醫學學會",
-   "category": "睡眠積分活動",
-   "level": "society",
-   "organizer": "台灣睡眠醫學學會",
-   "location": "台北醫學大學醫綜大樓B1 8001教室",
-   "region": "北區",
-   "online": false,
-   "credit": "睡眠 8 分",
-   "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=2",
-   "scraped_at": "2026-12-13T04:21:49Z",
-   "first_seen": "2026-11-08"
-  },
-  {
-   "id": "tspccm-10453",
-   "title": "第十七屆睡眠醫學專科醫師核心課程(二)",
-   "date": "2026-12-06",
-   "end_date": "",
-   "time": "09:00 ~ 16:00",
-   "source": "TSPCCM",
-   "source_name": "胸腔暨重症加護醫學會",
-   "category": "學術研討會",
-   "level": "society",
-   "organizer": "台灣睡眠醫學學會",
-   "location": "臺北醫學大學醫綜大樓8002教室",
-   "region": "北區",
-   "online": false,
-   "credit": "胸重 B類 5 分",
-   "note": "",
-   "url": "https://tspccm.formosasoft.com/conference/10453",
-   "scraped_at": "2026-12-13T04:21:33Z",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "tspccm-10486",
-   "title": "基層呼吸道研討會",
-   "date": "2026-12-06",
-   "end_date": "",
-   "time": "10:00 ~ 13:30",
-   "source": "TSPCCM",
-   "source_name": "胸腔暨重症加護醫學會",
-   "category": "學術研討會",
-   "level": "society",
-   "organizer": "台灣分級醫療學會",
-   "location": "台北市中正區衡陽路18號(上海極品海鮮餐廳)",
-   "region": "北區",
-   "online": false,
-   "credit": "胸重 B類 3 分",
-   "note": "",
-   "url": "https://tspccm.formosasoft.com/conference/10486",
-   "scraped_at": "2026-12-13T04:21:33Z",
-   "first_seen": "2026-11-30"
-  },
   {
    "id": "tspccm-10480",
    "title": "胸腔暨重症期刊討論會",
@@ -129,7 +29,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10480",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -149,7 +49,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10432",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -168,8 +68,8 @@
    "online": false,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=2",
-   "scraped_at": "2026-12-13T04:21:49Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=2",
+   "scraped_at": "2026-12-14T03:45:38Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -188,8 +88,8 @@
    "online": false,
    "credit": "睡眠 2 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=2",
-   "scraped_at": "2026-12-13T04:21:49Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=2",
+   "scraped_at": "2026-12-14T03:45:38Z",
    "first_seen": "2026-12-02"
   },
   {
@@ -208,8 +108,8 @@
    "online": false,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=2",
-   "scraped_at": "2026-12-13T04:21:49Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=2",
+   "scraped_at": "2026-12-14T03:45:38Z",
    "first_seen": "2026-12-02"
   },
   {
@@ -229,7 +129,7 @@
    "credit": "胸重 B類 8 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10455",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -249,7 +149,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10407",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -268,8 +168,8 @@
    "online": false,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-02"
   },
   {
@@ -289,7 +189,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10395",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -309,7 +209,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10446",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -328,8 +228,8 @@
    "online": false,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -349,7 +249,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10495",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -369,7 +269,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10441",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -388,8 +288,8 @@
    "online": false,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -409,7 +309,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10437",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -428,8 +328,8 @@
    "online": true,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -448,8 +348,8 @@
    "online": true,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -469,7 +369,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10491",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -488,8 +388,8 @@
    "online": false,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-02"
   },
   {
@@ -509,7 +409,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10475",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -529,7 +429,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10454",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -549,7 +449,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10462",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -569,7 +469,7 @@
    "credit": "",
    "note": "",
    "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/821.html",
-   "scraped_at": "2026-12-13T04:21:42Z",
+   "scraped_at": "2026-12-14T03:45:29Z",
    "first_seen": "2026-12-12"
   },
   {
@@ -588,8 +488,8 @@
    "online": false,
    "credit": "睡眠 4 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-11-08"
   },
   {
@@ -609,7 +509,7 @@
    "credit": "肺癌 2 分",
    "note": "",
    "url": "https://www.tlcs.org.tw/ehc-tlcs/s/w/edu/scheduleInfo1/schedule/1483",
-   "scraped_at": "2026-12-13T04:21:36Z",
+   "scraped_at": "2026-12-14T03:45:23Z",
    "first_seen": "2026-12-01"
   },
   {
@@ -629,7 +529,7 @@
    "credit": "",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10331",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -649,7 +549,7 @@
    "credit": "胸重 重症聯甄 4 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10385",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-10-30"
   },
   {
@@ -669,7 +569,7 @@
    "credit": "胸重 B類 9 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10442",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -688,8 +588,8 @@
    "online": false,
    "credit": "睡眠 2 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-11-08"
   },
   {
@@ -708,8 +608,8 @@
    "online": true,
    "credit": "睡眠 2 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-02"
   },
   {
@@ -729,7 +629,7 @@
    "credit": "胸重 B類 4 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10494",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -749,7 +649,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10476",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -769,7 +669,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10481",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -789,7 +689,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10433",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -808,8 +708,8 @@
    "online": true,
    "credit": "睡眠 2 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -829,7 +729,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10473",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -849,7 +749,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10508",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -869,7 +769,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10482",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -889,7 +789,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10408",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -909,7 +809,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 12/15 18:00-19:30 CET",
    "url": "https://channel.ersnet.org/media-122482-ai-enabled-sleep-medicine-clinical-application-in-paediatric-and-adult-osa-15-december-2026",
-   "scraped_at": "2026-12-13T04:21:52Z",
+   "scraped_at": "2026-12-14T03:45:40Z",
    "first_seen": "2026-11-06"
   },
   {
@@ -929,7 +829,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10411",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -949,7 +849,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10447",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -969,7 +869,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10483",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -989,7 +889,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10496",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1009,7 +909,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10507",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -1029,7 +929,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10503",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1048,8 +948,8 @@
    "online": false,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-02"
   },
   {
@@ -1069,7 +969,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10470",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1088,8 +988,8 @@
    "online": false,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-11-14"
   },
   {
@@ -1109,7 +1009,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10438",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1129,7 +1029,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10484",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1149,7 +1049,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 12/17 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122725-journal-club-acute-respiratory-distress-syndrome-60-year-anniversary-are-we-there-yet-17-december-2026",
-   "scraped_at": "2026-12-13T04:21:53Z",
+   "scraped_at": "2026-12-14T03:45:41Z",
    "first_seen": "2026-11-14"
   },
   {
@@ -1168,8 +1068,8 @@
    "online": true,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -1189,7 +1089,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10492",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1208,8 +1108,8 @@
    "online": false,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-02"
   },
   {
@@ -1229,7 +1129,7 @@
    "credit": "胸重 B類 4 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10501",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1249,7 +1149,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10488",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1269,7 +1169,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10172",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-10-24"
   },
   {
@@ -1289,7 +1189,7 @@
    "credit": "胸重 B類 4 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10430",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1309,7 +1209,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10403",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -1329,7 +1229,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10500",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1349,7 +1249,7 @@
    "credit": "胸重 B類 4 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10514",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -1369,7 +1269,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10402",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-06"
   },
   {
@@ -1389,7 +1289,7 @@
    "credit": "",
    "note": "",
    "url": "https://www.tstld.org/event_detail/36",
-   "scraped_at": "2026-12-13T04:21:37Z",
+   "scraped_at": "2026-12-14T03:45:24Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -1409,7 +1309,7 @@
    "credit": "重症",
    "note": "",
    "url": "https://www.tsccm.org.tw/od/Academic/index.asp?act_kindid=1",
-   "scraped_at": "2026-12-13T04:21:43Z",
+   "scraped_at": "2026-12-14T03:45:31Z",
    "first_seen": "2026-11-25"
   },
   {
@@ -1429,7 +1329,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10477",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1449,7 +1349,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10434",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1469,7 +1369,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10409",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-02"
   },
   {
@@ -1489,7 +1389,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10440",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1509,7 +1409,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10448",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1529,7 +1429,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10497",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1549,7 +1449,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10489",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1568,8 +1468,8 @@
    "online": false,
    "credit": "睡眠 3 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -1588,8 +1488,8 @@
    "online": false,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -1609,7 +1509,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10439",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1629,7 +1529,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10478",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1648,8 +1548,8 @@
    "online": false,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-02"
   },
   {
@@ -1669,7 +1569,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10435",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1689,7 +1589,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10451",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -1709,7 +1609,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10426",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-04"
   },
   {
@@ -1728,8 +1628,8 @@
    "online": false,
    "credit": "睡眠 1 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-02"
   },
   {
@@ -1749,7 +1649,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10460",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -1769,7 +1669,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10461",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-17"
   },
   {
@@ -1789,7 +1689,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10510",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -1809,7 +1709,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10498",
-   "scraped_at": "2026-12-13T04:21:33Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1829,7 +1729,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10471",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1849,7 +1749,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10485",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1869,7 +1769,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10505",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1889,7 +1789,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10493",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1909,7 +1809,7 @@
    "credit": "胸重 B類 15 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10509",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -1929,7 +1829,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10472",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1949,7 +1849,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 1/12 18:00-19:00 CET",
    "url": "https://channel.ersnet.org/media-122805-journal-club-advances-in-bronchoscopic-diagnosis-of-lung-lesions-12-january-2027",
-   "scraped_at": "2026-12-13T04:21:54Z",
+   "scraped_at": "2026-12-14T03:45:42Z",
    "first_seen": "2026-12-03"
   },
   {
@@ -1969,7 +1869,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10504",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -1989,7 +1889,7 @@
    "credit": "胸重 B類 3 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10506",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -2009,7 +1909,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10517",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -2029,7 +1929,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10511",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -2049,7 +1949,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 1/14 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122798-optimising-patients-for-curative-intent-therapy-prehabilitation-risk-reduction-comorbidities-and-shared-decision-making-14-january-2027",
-   "scraped_at": "2026-12-13T04:21:56Z",
+   "scraped_at": "2026-12-14T03:45:44Z",
    "first_seen": "2026-11-25"
   },
   {
@@ -2069,7 +1969,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10499",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-11-30"
   },
   {
@@ -2088,8 +1988,8 @@
    "online": false,
    "credit": "睡眠 6 分",
    "note": "",
-   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-06&edate=2027-04-12&page=1",
-   "scraped_at": "2026-12-13T04:21:47Z",
+   "url": "https://www.tssm.org.tw/learn_list.php?sdate=2026-12-07&edate=2027-04-13&page=1",
+   "scraped_at": "2026-12-14T03:45:35Z",
    "first_seen": "2026-12-02"
   },
   {
@@ -2109,7 +2009,7 @@
    "credit": "肺癌 1 分",
    "note": "",
    "url": "https://www.tlcs.org.tw/ehc-tlcs/s/w/edu/scheduleInfo1/schedule/1490",
-   "scraped_at": "2026-12-13T04:21:36Z",
+   "scraped_at": "2026-12-14T03:45:23Z",
    "first_seen": "2026-12-07"
   },
   {
@@ -2129,7 +2029,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10515",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -2149,7 +2049,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 1/19 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122580-airway-diseases-year-in-review-2026-19-january-2027",
-   "scraped_at": "2026-12-13T04:21:57Z",
+   "scraped_at": "2026-12-14T03:45:45Z",
    "first_seen": "2026-11-06"
   },
   {
@@ -2169,7 +2069,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10513",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -2189,7 +2089,7 @@
    "credit": "胸重 B類 2 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10512",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -2209,7 +2109,7 @@
    "credit": "胸重 B類 1 分",
    "note": "",
    "url": "https://tspccm.formosasoft.com/conference/10516",
-   "scraped_at": "2026-12-13T04:21:34Z",
+   "scraped_at": "2026-12-14T03:45:20Z",
    "first_seen": "2026-12-09"
   },
   {
@@ -2229,7 +2129,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 1/28 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122800-when-ipf-meets-lung-cancer-translating-the-new-ers-clinical-practice-guideline-into-clinical-practice-28-january-2027",
-   "scraped_at": "2026-12-13T04:21:59Z",
+   "scraped_at": "2026-12-14T03:45:46Z",
    "first_seen": "2026-12-01"
   },
   {
@@ -2249,7 +2149,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 2/11 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122803-respiratory-infections-across-europe-new-insights-from-observational-research-11-february-2027",
-   "scraped_at": "2026-12-13T04:22:00Z",
+   "scraped_at": "2026-12-14T03:45:47Z",
    "first_seen": "2026-12-02"
   },
   {
@@ -2269,7 +2169,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 2/18 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122806-who-is-fit-for-surgery-radiotherapy-or-combined-modality-evidence-based-pathways-from-the-2025-ers-ests-guideline-18-february-2027",
-   "scraped_at": "2026-12-13T04:22:01Z",
+   "scraped_at": "2026-12-14T03:45:48Z",
    "first_seen": "2026-12-03"
   },
   {
@@ -2289,7 +2189,7 @@
    "credit": "",
    "note": "已換算台灣時間；原訂 2/22 17:00-18:00 CET",
    "url": "https://channel.ersnet.org/media-122261-beyond-silicosis-artificial-stone-dust-as-a-new-global-clinical-emergency-22-february-2027",
-   "scraped_at": "2026-12-13T04:22:02Z",
+   "scraped_at": "2026-12-14T03:45:49Z",
    "first_seen": "2026-11-06"
   },
   {
@@ -2309,7 +2209,7 @@
    "credit": "",
    "note": "",
    "url": "https://www.seccm.org.tw/orgNews/News_info.asp?/822.html",
-   "scraped_at": "2026-12-13T04:21:42Z",
+   "scraped_at": "2026-12-14T03:45:29Z",
    "first_seen": "2026-12-12"
   }
  ]
